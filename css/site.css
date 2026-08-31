@@ -11,6 +11,7 @@
   --stone: #5a5c56;
   --hairline: #d7d9d0;
   --field-deep: #16281f;
+  --field-hover: #14251f;
 
   --font-display: "Fraunces", serif;
   --font-body: "Source Sans 3", sans-serif;
@@ -18,7 +19,7 @@
   --measure: 38rem;
   --wide: 66rem;
   --gutter: clamp(1.15rem, 3.5vw, 2.25rem);
-  --radius: 6px;
+  --radius: 4px;
   --radius-card: 8px;
 }
 
@@ -59,7 +60,7 @@ a {
 }
 
 a:hover {
-  color: var(--field-deep);
+  color: var(--field-hover);
 }
 
 a:focus-visible,
@@ -120,8 +121,8 @@ select:focus-visible {
 
 .house-mark {
   display: block;
-  width: 28px;
-  height: 28px;
+  width: 40px;
+  height: 40px;
   flex-shrink: 0;
 }
 
@@ -137,8 +138,8 @@ select:focus-visible {
   font-optical-sizing: auto;
   font-variation-settings: "SOFT" 0, "WONK" 1;
   font-weight: 600;
-  font-size: 0.8125rem;
-  letter-spacing: 0.14em;
+  font-size: 1.5rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--field);
 }
@@ -235,7 +236,7 @@ select:focus-visible {
 }
 
 .btn:hover {
-  background: var(--field-deep);
+  background: var(--field-hover);
   color: var(--paper);
 }
 
@@ -388,7 +389,7 @@ select:focus-visible {
 }
 
 .band .section-label {
-  color: var(--straw);
+  color: var(--paper);
 }
 
 .band h2 {

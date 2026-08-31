@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://godsquadtechteam.com/
+Sitemap: https://godsquadtechteam.com/sitemap.xml
