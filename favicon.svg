@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="God Squad Tech Team">
+  <rect width="64" height="64" fill="#1F3A2F"/>
+  <rect x="10" y="30" width="44" height="2" fill="#C4B48A"/>
+  <text x="32" y="26" text-anchor="middle" fill="#F7F8F4" font-family="Georgia, serif" font-size="14" font-weight="600" letter-spacing="1">GS</text>
+  <text x="32" y="50" text-anchor="middle" fill="#C4B48A" font-family="Georgia, serif" font-size="9" letter-spacing="2">TT</text>
+</svg>
