@@ -46,6 +46,6 @@ The Give page links to a Stripe **test** Payment Link. Gifts are not live and ar
 
 - Headings: Fraunces
 - Body: Source Sans 3
-- Field green `#1F3A2F`, sage leaf `#5C6B4A`, fig wine `#8B3D4A` (tiny emphasis), harvest straw `#C4B48A`, sage linen `#EEF0E8`, paper `#F7F8F4`, ink `#1C1B19`, stone `#5A5C56`, hairline `#D7D9D0`
+- Field `#1F3A2F`, sage `#5C6B4A`, fig wine `#8B3D4A` (emphasis only), harvest `#C4B48A` (fill/rule on field only), linen `#EEF0E8`, paper `#F7F8F4`, ink `#1C1B19`, stone `#5A5C56`, hairline `#D7D9D0`
 
-Logo is words only, stacked: GOD SQUAD / TECH TEAM.
+Header: house mark (two harvest lines on a field square) plus stacked GOD SQUAD / TECH TEAM. Favicon is that house mark. Product marks live in `/img/`.

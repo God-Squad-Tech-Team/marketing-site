@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="God Squad Tech Team">
-  <rect width="64" height="64" fill="#1F3A2F"/>
-  <rect x="10" y="30" width="44" height="2" fill="#C4B48A"/>
-  <text x="32" y="26" text-anchor="middle" fill="#F7F8F4" font-family="Georgia, serif" font-size="14" font-weight="600" letter-spacing="1">GS</text>
-  <text x="32" y="50" text-anchor="middle" fill="#C4B48A" font-family="Georgia, serif" font-size="9" letter-spacing="2">TT</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="God Squad Tech Team">
+  <path d="M56 0H8C3.58172 0 0 3.58172 0 8V56C0 60.4183 3.58172 64 8 64H56C60.4183 64 64 60.4183 64 56V8C64 3.58172 60.4183 0 56 0Z" fill="#1F3A2F"/>
+  <path d="M50 28H14C12.8954 28 12 28.8954 12 30C12 31.1046 12.8954 32 14 32H50C51.1046 32 52 31.1046 52 30C52 28.8954 51.1046 28 50 28Z" fill="#C4B48A"/>
+  <path d="M44.5 38H19.5C18.6716 38 18 38.6716 18 39.5C18 40.3284 18.6716 41 19.5 41H44.5C45.3284 41 46 40.3284 46 39.5C46 38.6716 45.3284 38 44.5 38Z" fill="#C4B48A"/>
 </svg>

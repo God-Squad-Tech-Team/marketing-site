@@ -18,7 +18,8 @@
   --measure: 38rem;
   --wide: 68rem;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
-  --radius: 2px;
+  --radius: 6px;
+  --radius-card: 8px;
 }
 
 *,
@@ -99,34 +100,44 @@ select:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
-  padding: 1rem 0;
+  padding: 0.85rem 0;
   flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  color: var(--field);
+}
+
+.brand:hover {
+  color: var(--field);
+}
+
+.house-mark {
+  display: block;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
 }
 
 .wordmark {
   display: flex;
   flex-direction: column;
-  text-decoration: none;
-  color: var(--field);
-  line-height: 1.05;
-}
-
-.wordmark:hover {
-  color: var(--sage);
+  line-height: 1;
 }
 
 .wordmark-top,
 .wordmark-bottom {
   font-family: var(--font-display);
+  font-optical-sizing: auto;
   font-weight: 600;
-  font-size: 0.78rem;
-  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-}
-
-.wordmark-bottom {
-  color: var(--sage);
-  letter-spacing: 0.2em;
+  color: var(--field);
 }
 
 .nav {
@@ -149,7 +160,7 @@ select:focus-visible {
 }
 
 .nav a[aria-current="page"] {
-  box-shadow: inset 0 -1px 0 var(--straw);
+  box-shadow: inset 0 -1px 0 var(--field);
 }
 
 /* Hero */
@@ -197,7 +208,7 @@ select:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 2.75rem;
+  min-height: 2.5rem;
   padding: 0.55rem 1.15rem;
   border: 1px solid var(--field);
   border-radius: var(--radius);
@@ -205,8 +216,10 @@ select:focus-visible {
   color: var(--paper);
   text-decoration: none;
   font-family: var(--font-body);
-  font-size: 0.98rem;
+  font-size: 0.95rem;
   font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: none;
   cursor: pointer;
 }
 
@@ -216,13 +229,21 @@ select:focus-visible {
 }
 
 .btn-ghost {
-  background: transparent;
+  background: var(--paper);
+  border-color: var(--hairline);
   color: var(--field);
 }
 
 .btn-ghost:hover {
   background: var(--paper);
+  border-color: var(--field);
   color: var(--field);
+}
+
+.btn-join {
+  min-height: 2rem;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.82rem;
 }
 
 .hero-note {
@@ -286,7 +307,15 @@ select:focus-visible {
   padding: 1.35rem 1.3rem 1.4rem;
   background: var(--paper);
   border: 1px solid var(--hairline);
-  border-top: 3px solid var(--straw);
+  border-radius: var(--radius-card);
+  box-shadow: none;
+}
+
+.product-mark {
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 0.85rem;
 }
 
 .platform h3 {
@@ -300,7 +329,7 @@ select:focus-visible {
 .platform-url {
   margin: 0 0 0.85rem;
   font-size: 0.88rem;
-  color: var(--sage);
+  color: var(--stone);
 }
 
 .platform p {
@@ -342,10 +371,9 @@ select:focus-visible {
 
 .band {
   background: var(--field);
-  color: var(--linen);
+  color: var(--paper);
 }
 
-.band h2,
 .band .section-label {
   color: var(--straw);
 }
@@ -376,7 +404,7 @@ select:focus-visible {
 
 .work-item p {
   margin: 0;
-  color: var(--linen);
+  color: var(--paper);
 }
 
 /* Page header (inner pages) */
@@ -429,6 +457,8 @@ select:focus-visible {
   padding: 1.5rem 1.4rem 1.6rem;
   background: var(--paper);
   border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
+  box-shadow: none;
 }
 
 .field {
@@ -490,8 +520,10 @@ select:focus-visible {
 .notice {
   margin: 1.5rem 0;
   padding: 1rem 1.1rem;
-  border: 1px solid var(--straw);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
   background: var(--paper);
+  box-shadow: none;
 }
 
 .notice strong {
@@ -527,8 +559,8 @@ select:focus-visible {
   }
 }
 
-.footer-brand .wordmark-bottom {
-  color: var(--sage);
+.footer-brand .brand {
+  pointer-events: none;
 }
 
 .footer-copy {
