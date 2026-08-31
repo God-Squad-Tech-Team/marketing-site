@@ -30,7 +30,7 @@ Optional IPv6 AAAA records:
 
 **www** — CNAME to `god-squad-tech-team.github.io`.
 
-Do not point this domain at Coord (or any other) infrastructure. This site is GSTT only.
+This domain is for the GSTT marketing site only. Do not point it at other infrastructure.
 
 ## HTTPS
 

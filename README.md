@@ -4,7 +4,7 @@ Static Field & Table site for **[godsquadtechteam.com](https://godsquadtechteam.
 
 Volunteer-first. Forming a Tennessee nonprofit. We do **not** claim 501(c)(3) recognition.
 
-This is GSTT only. No Coord brand, no orange, no proptech language.
+This is GSTT only. Field & Table palette. No orange, no other-brand marks.
 
 ## Local
 
