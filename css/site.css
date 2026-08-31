@@ -138,7 +138,8 @@ select:focus-visible {
   font-optical-sizing: auto;
   font-variation-settings: "SOFT" 0, "WONK" 1;
   font-weight: 600;
-  font-size: 1.5rem;
+  /* Kit floor is 24px; below that, house mark alone. Pin px so rem cannot undershoot. */
+  font-size: 24px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--field);
